@@ -3,6 +3,8 @@
 A live map of the world's earthquakes, built with Go, React, TypeScript and D3.
 Data comes from the public [USGS earthquake feed](https://earthquake.usgs.gov/earthquakes/feed/v1.0/geojson.php). No API key is needed.
 
+**[See it live](https://quakewatch-mfiz.onrender.com)** (free hosting, so the first load can take about a minute)
+
 ![Quakewatch showing live earthquakes](docs/screenshot.png)
 
 ## How it works
